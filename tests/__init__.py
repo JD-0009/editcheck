@@ -1,0 +1,1 @@
+"""EditCheck automated tests."""
